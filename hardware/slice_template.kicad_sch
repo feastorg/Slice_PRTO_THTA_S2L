@@ -6633,7 +6633,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 189.992 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6793,7 +6793,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n 50V X7R"
 			(at 132.08 93.9736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6953,7 +6953,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 10V X5R"
 			(at 132.08 104.1336 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7478,7 +7478,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uH"
+		(property "Value" "4.7uH Isat>=1.4A"
 			(at 132.334 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7663,7 +7663,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 10V X5R"
 			(at 142.24 104.1336 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7902,7 +7902,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V X5R"
 			(at 97.79 101.5937 0)
 			(show_name no)
 			(do_not_autoplace no)
