@@ -46,9 +46,7 @@ Every header is a 2.54 mm pin header, marked on the silkscreen.
   Prototyping / THT Array / SLC_PRTO_THTA / G3 r1 12-2026".
 - Tested: none recorded.
 - Known issues: [#11](https://github.com/feastorg/Slice_PRTO_THTA_S2L/issues/11)
-  (core v1 follow-ups: D2's value, the silk title, the prototype-header
-  exception), [#7](https://github.com/feastorg/Slice_PRTO_THTA_S2L/issues/7)
-  (the template fix pack).
+  (core v1 follow-ups: D2's value, the prototype-header exception).
 
 ## Use
 
