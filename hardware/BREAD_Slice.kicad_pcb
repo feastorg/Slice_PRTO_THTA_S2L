@@ -19536,14 +19536,6 @@
 		(uuid "fe9fce57-768f-48fe-b42f-56e24ec09378")
 	)
 	(segment
-		(start 175.64 102.64)
-		(end 175.63 102.63)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "")
-		(uuid "839b64cd-0630-434c-8f2d-6db27424cd2c")
-	)
-	(segment
 		(start 168.25 133.8)
 		(end 168.25 109.6)
 		(width 1.5)
