@@ -16,8 +16,8 @@ Every header is a 2.54 mm pin header, marked on the silkscreen.
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J9 | +12V (wrong, see below) | bus power ground (GNDPWR), all 6 pins |
-| J6 | PGND (wrong, see below) | bus +12V, all 6 pins |
+| J9 | PGND | bus power ground (GNDPWR), all 6 pins |
+| J6 | +12V | bus +12V, all 6 pins |
 | J4 | I/O, D6–D13 | pin 1 D6 through pin 8 D13; D11–D13 are MOSI, MISO, SCK |
 | J7 | +5V | +5V from the slice's buck, all 8 pins |
 | J10 | GND | logic ground, all 8 pins |
@@ -27,11 +27,6 @@ Every header is a 2.54 mm pin header, marked on the silkscreen.
 | J11 | GND | logic ground, all 8 pins |
 | J1 | AREF / GND | pin 1 Nano AREF, pin 2 GND |
 | J3 | 3V3 / GND | pin 1 the Nano's 3.3 V output, pin 2 GND |
-
-**The +12V and PGND silk labels are swapped.** The row nearer the pad
-grid (J9) is power ground; the row below it, nearer SW1 (J6), is +12V.
-The silkscreen marks them the other way round. Check with a meter before
-powering a circuit from either row.
 
 ## Nano pin map
 
@@ -53,8 +48,7 @@ powering a circuit from either row.
 - Known issues: [#11](https://github.com/feastorg/Slice_PRTO_THTA_S2L/issues/11)
   (core v1 follow-ups: D2's value, the silk title, the prototype-header
   exception), [#7](https://github.com/feastorg/Slice_PRTO_THTA_S2L/issues/7)
-  (the template fix pack), and the swapped +12V and PGND labels above,
-  which no issue tracks yet.
+  (the template fix pack).
 
 ## Use
 
