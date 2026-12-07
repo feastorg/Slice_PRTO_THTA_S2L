@@ -11515,7 +11515,7 @@
 		)
 	)
 	(gr_text "+12V"
-		(at 140.91 82.49 315)
+		(at 141.07 86.16 315)
 		(layer "F.SilkS")
 		(uuid "824c3f02-8f9c-4a31-a745-1b2f82ada59a")
 		(effects
@@ -11528,7 +11528,7 @@
 		)
 	)
 	(gr_text "PGND"
-		(at 141.07 86.16 315)
+		(at 140.91 82.49 315)
 		(layer "F.SilkS")
 		(uuid "4bdc6bfb-1a66-488f-b368-741d4194885c")
 		(effects
