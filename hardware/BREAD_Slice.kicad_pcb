@@ -11255,7 +11255,7 @@
 			)
 		)
 	)
-	(gr_text "BREAD Slice\nHeaders\nProto\nSLC_PRTO_head.\nR3 05-2025"
+	(gr_text "BREAD Slice\nPrototyping\nTHT Array\nSLC_PRTO_THTA\nG3 r1 12-2026"
 		(at 128.1 103.4 270)
 		(layer "F.SilkS")
 		(uuid "5abfd3cf-8b82-409d-b0dd-ab0b45a460bd")

@@ -42,8 +42,8 @@ Every header is a 2.54 mm pin header, marked on the silkscreen.
 
 ## Status
 
-- Built: not yet built. The silkscreen title reads "BREAD Slice / Headers /
-  Proto / SLC_PRTO_head. / R3 05-2025".
+- Built: not yet built. The silkscreen title reads "BREAD Slice /
+  Prototyping / THT Array / SLC_PRTO_THTA / G3 r1 12-2026".
 - Tested: none recorded.
 - Known issues: [#11](https://github.com/feastorg/Slice_PRTO_THTA_S2L/issues/11)
   (core v1 follow-ups: D2's value, the silk title, the prototype-header
