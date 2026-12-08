@@ -6667,12 +6667,12 @@
 			)
 		)
 		(property "Value" "22u 16V X5R"
-			(at 132.08 104.1336 0)
+			(at 125.47 107.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -7399,12 +7399,12 @@
 			)
 		)
 		(property "Value" "22u 16V X5R"
-			(at 142.24 104.1336 0)
+			(at 136.77 107.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
