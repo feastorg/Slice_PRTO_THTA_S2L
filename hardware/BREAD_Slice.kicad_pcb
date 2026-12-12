@@ -12132,6 +12132,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12150,6 +12154,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12168,6 +12176,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12186,6 +12198,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12204,6 +12220,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12222,6 +12242,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12240,6 +12264,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12258,6 +12286,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12276,6 +12308,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12294,6 +12330,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12312,6 +12352,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12330,6 +12374,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12348,6 +12396,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12366,6 +12418,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12384,6 +12440,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12402,6 +12462,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12420,6 +12484,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12438,6 +12506,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12456,6 +12528,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12474,6 +12550,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12492,6 +12572,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12510,6 +12594,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12528,6 +12616,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12546,6 +12638,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12564,6 +12660,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12582,6 +12682,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12600,6 +12704,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12618,6 +12726,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12636,6 +12748,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12654,6 +12770,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12672,6 +12792,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12690,6 +12814,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12708,6 +12836,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12726,6 +12858,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12744,6 +12880,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12762,6 +12902,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12780,6 +12924,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12798,6 +12946,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12816,6 +12968,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12834,6 +12990,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12852,6 +13012,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12870,6 +13034,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12888,6 +13056,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12906,6 +13078,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12924,6 +13100,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12942,6 +13122,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12960,6 +13144,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12978,6 +13166,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -12996,6 +13188,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13014,6 +13210,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13032,6 +13232,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13050,6 +13254,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13068,6 +13276,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13086,6 +13298,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13104,6 +13320,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13122,6 +13342,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13140,6 +13364,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13158,6 +13386,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13176,6 +13408,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13194,6 +13430,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13212,6 +13452,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13230,6 +13474,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13248,6 +13496,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13266,6 +13518,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13284,6 +13540,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13302,6 +13562,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13320,6 +13584,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13338,6 +13606,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13356,6 +13628,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13374,6 +13650,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13392,6 +13672,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13410,6 +13694,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13428,6 +13716,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13446,6 +13738,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13464,6 +13760,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13482,6 +13782,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13500,6 +13804,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13518,6 +13826,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13536,6 +13848,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13554,6 +13870,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13572,6 +13892,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13590,6 +13914,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13608,6 +13936,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13626,6 +13958,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13644,6 +13980,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13662,6 +14002,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13680,6 +14024,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13698,6 +14046,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13716,6 +14068,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13734,6 +14090,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13752,6 +14112,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13770,6 +14134,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13788,6 +14156,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13806,6 +14178,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13824,6 +14200,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13842,6 +14222,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13860,6 +14244,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13878,6 +14266,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13896,6 +14288,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13914,6 +14310,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13932,6 +14332,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13950,6 +14354,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13968,6 +14376,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -13986,6 +14398,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14004,6 +14420,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14022,6 +14442,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14040,6 +14464,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14058,6 +14486,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14076,6 +14508,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14094,6 +14530,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14112,6 +14552,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14130,6 +14574,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14148,6 +14596,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14166,6 +14618,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14184,6 +14640,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14202,6 +14662,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14220,6 +14684,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14238,6 +14706,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14256,6 +14728,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14274,6 +14750,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14292,6 +14772,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14310,6 +14794,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14328,6 +14816,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14346,6 +14838,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14364,6 +14860,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14382,6 +14882,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14400,6 +14904,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14418,6 +14926,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14436,6 +14948,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14454,6 +14970,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14472,6 +14992,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14490,6 +15014,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14508,6 +15036,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14526,6 +15058,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14544,6 +15080,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14562,6 +15102,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14580,6 +15124,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14598,6 +15146,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14616,6 +15168,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14634,6 +15190,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14652,6 +15212,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14670,6 +15234,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14688,6 +15256,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14706,6 +15278,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14724,6 +15300,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14742,6 +15322,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14760,6 +15344,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14778,6 +15366,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14796,6 +15388,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14814,6 +15410,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14832,6 +15432,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14850,6 +15454,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14868,6 +15476,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14886,6 +15498,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14904,6 +15520,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14922,6 +15542,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14940,6 +15564,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14958,6 +15586,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14976,6 +15608,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -14994,6 +15630,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15012,6 +15652,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15030,6 +15674,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15048,6 +15696,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15066,6 +15718,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15084,6 +15740,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15102,6 +15762,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15120,6 +15784,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15138,6 +15806,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15156,6 +15828,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15174,6 +15850,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15192,6 +15872,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15210,6 +15894,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15228,6 +15916,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15246,6 +15938,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15264,6 +15960,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15282,6 +15982,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15300,6 +16004,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15318,6 +16026,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15336,6 +16048,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15354,6 +16070,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15372,6 +16092,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15390,6 +16114,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15408,6 +16136,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15426,6 +16158,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15444,6 +16180,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15462,6 +16202,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15480,6 +16224,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15498,6 +16246,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15516,6 +16268,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15534,6 +16290,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15552,6 +16312,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15570,6 +16334,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15588,6 +16356,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15606,6 +16378,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15624,6 +16400,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15642,6 +16422,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15660,6 +16444,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15678,6 +16466,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15696,6 +16488,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15714,6 +16510,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15732,6 +16532,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15750,6 +16554,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15768,6 +16576,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15786,6 +16598,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15804,6 +16620,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15822,6 +16642,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15840,6 +16664,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15858,6 +16686,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15876,6 +16708,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15894,6 +16730,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15912,6 +16752,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15930,6 +16774,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15948,6 +16796,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15966,6 +16818,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -15984,6 +16840,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16002,6 +16862,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16020,6 +16884,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16038,6 +16906,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16056,6 +16928,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16074,6 +16950,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16092,6 +16972,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16110,6 +16994,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16128,6 +17016,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16146,6 +17038,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16164,6 +17060,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16182,6 +17082,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16200,6 +17104,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16218,6 +17126,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16236,6 +17148,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16254,6 +17170,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16272,6 +17192,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16290,6 +17214,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16308,6 +17236,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16326,6 +17258,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16344,6 +17280,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16362,6 +17302,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16380,6 +17324,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16398,6 +17346,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16416,6 +17368,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16434,6 +17390,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16452,6 +17412,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16470,6 +17434,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16488,6 +17456,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16506,6 +17478,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16524,6 +17500,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16542,6 +17522,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16560,6 +17544,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16578,6 +17566,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16596,6 +17588,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16614,6 +17610,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16632,6 +17632,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16650,6 +17654,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16668,6 +17676,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16686,6 +17698,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16704,6 +17720,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16722,6 +17742,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16740,6 +17764,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16758,6 +17786,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16776,6 +17808,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16794,6 +17830,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16812,6 +17852,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16830,6 +17874,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16848,6 +17896,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16866,6 +17918,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16884,6 +17940,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16902,6 +17962,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16920,6 +17984,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16938,6 +18006,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16956,6 +18028,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16974,6 +18050,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -16992,6 +18072,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17010,6 +18094,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17028,6 +18116,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17046,6 +18138,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17064,6 +18160,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17082,6 +18182,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17100,6 +18204,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17118,6 +18226,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17136,6 +18248,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17154,6 +18270,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17172,6 +18292,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17190,6 +18314,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17208,6 +18336,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17226,6 +18358,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17244,6 +18380,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17262,6 +18402,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17280,6 +18424,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17298,6 +18446,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17316,6 +18468,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17334,6 +18490,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17352,6 +18512,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17370,6 +18534,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17388,6 +18556,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17406,6 +18578,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17424,6 +18600,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17442,6 +18622,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17460,6 +18644,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17478,6 +18666,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17496,6 +18688,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17514,6 +18710,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17532,6 +18732,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17550,6 +18754,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17568,6 +18776,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17586,6 +18798,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17604,6 +18820,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17622,6 +18842,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17640,6 +18864,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17658,6 +18886,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17676,6 +18908,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17694,6 +18930,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17712,6 +18952,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17730,6 +18974,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17748,6 +18996,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17766,6 +19018,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17784,6 +19040,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17802,6 +19062,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17820,6 +19084,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17838,6 +19106,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17856,6 +19128,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17874,6 +19150,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17892,6 +19172,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17910,6 +19194,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17928,6 +19216,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17946,6 +19238,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17964,6 +19260,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -17982,6 +19282,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18000,6 +19304,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18018,6 +19326,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18036,6 +19348,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18054,6 +19370,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18072,6 +19392,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18090,6 +19414,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18108,6 +19436,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18126,6 +19458,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18144,6 +19480,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18162,6 +19502,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18180,6 +19524,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18198,6 +19546,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18216,6 +19568,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18234,6 +19590,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18252,6 +19612,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18270,6 +19634,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18288,6 +19656,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18306,6 +19678,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18324,6 +19700,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18342,6 +19722,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18360,6 +19744,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18378,6 +19766,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18396,6 +19788,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18414,6 +19810,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18432,6 +19832,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18450,6 +19854,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18468,6 +19876,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18486,6 +19898,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18504,6 +19920,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18522,6 +19942,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18540,6 +19964,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18558,6 +19986,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18576,6 +20008,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18594,6 +20030,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18612,6 +20052,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18630,6 +20074,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18648,6 +20096,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18666,6 +20118,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18684,6 +20140,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18702,6 +20162,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18720,6 +20184,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18738,6 +20206,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18756,6 +20228,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18774,6 +20250,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18792,6 +20272,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18810,6 +20294,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18828,6 +20316,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18846,6 +20338,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18864,6 +20360,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18882,6 +20382,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18900,6 +20404,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18918,6 +20426,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18936,6 +20448,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18954,6 +20470,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18972,6 +20492,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -18990,6 +20514,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19008,6 +20536,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19026,6 +20558,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19044,6 +20580,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19062,6 +20602,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19080,6 +20624,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19098,6 +20646,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19116,6 +20668,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19134,6 +20690,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19152,6 +20712,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19170,6 +20734,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19188,6 +20756,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19206,6 +20778,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19224,6 +20800,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19242,6 +20822,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19260,6 +20844,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19278,6 +20866,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19296,6 +20888,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19314,6 +20910,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19332,6 +20932,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19350,6 +20954,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19368,6 +20976,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19386,6 +20998,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19404,6 +21020,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19422,6 +21042,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19440,6 +21064,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19458,6 +21086,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19476,6 +21108,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19494,6 +21130,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19512,6 +21152,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19530,6 +21174,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19548,6 +21196,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19566,6 +21218,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19584,6 +21240,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19602,6 +21262,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19620,6 +21284,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19638,6 +21306,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19656,6 +21328,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19674,6 +21350,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19692,6 +21372,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19710,6 +21394,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19728,6 +21416,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19746,6 +21438,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19764,6 +21460,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19782,6 +21482,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19800,6 +21504,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19818,6 +21526,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19836,6 +21548,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19854,6 +21570,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19872,6 +21592,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19890,6 +21614,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19908,6 +21636,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19926,6 +21658,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19944,6 +21680,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19962,6 +21702,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19980,6 +21724,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -19998,6 +21746,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20016,6 +21768,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20034,6 +21790,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20558,6 +22318,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20595,6 +22359,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20613,6 +22381,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20668,6 +22440,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20704,6 +22480,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20741,6 +22521,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20759,6 +22543,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20833,6 +22621,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20851,6 +22643,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20869,6 +22665,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20944,6 +22744,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20962,6 +22766,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -20988,6 +22796,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21006,6 +22818,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21024,6 +22840,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21042,6 +22862,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21060,6 +22884,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21096,6 +22924,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21114,6 +22946,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21132,6 +22968,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21168,6 +23008,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21186,6 +23030,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21204,6 +23052,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21297,6 +23149,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21315,6 +23171,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21352,6 +23212,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21370,6 +23234,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
@@ -21388,6 +23256,10 @@
 		(size 1.75)
 		(drill 1)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front no)
+			(back no)
+		)
 		(capping no)
 		(covering
 			(front no)
