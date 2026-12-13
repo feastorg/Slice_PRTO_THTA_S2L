@@ -11375,27 +11375,105 @@
 		(layer "F.SilkS")
 		(uuid "fc032e46-13c1-47f1-8a1c-0a4d8eedebe6")
 	)
-	(gr_rect
+	(gr_line
+		(start 169.86 104.45)
+		(end 169.86 77.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "68b166ba-1fb6-5a75-b766-ec4ad96b2e22")
+	)
+	(gr_line
+		(start 169.86 77.8)
+		(end 166.57 77.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6802e6a-b28c-5bb1-8228-add7fc16e447")
+	)
+	(gr_line
 		(start 166.57 77.8)
+		(end 166.57 129.08)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5132eed2-15ec-5dfd-9b7b-23e850cd5815")
+	)
+	(gr_line
+		(start 166.57 129.08)
 		(end 169.86 129.08)
 		(stroke
 			(width 0.15)
 			(type solid)
 		)
-		(fill no)
 		(layer "F.SilkS")
-		(uuid "09db263b-0265-48c3-a109-8bd1b1eca5ff")
+		(uuid "eadfaacc-2005-5782-bd46-d830ee0003c3")
 	)
-	(gr_rect
+	(gr_line
+		(start 169.86 129.08)
+		(end 169.86 107.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "510c45cb-5183-56f1-8d9e-8ba903f9c949")
+	)
+	(gr_line
+		(start 170 104.45)
+		(end 170 77.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "db4d0215-360a-5301-9ee7-b8d78d7cec61")
+	)
+	(gr_line
 		(start 170 77.8)
+		(end 173.44 77.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fadba921-e352-5697-8b3b-3bd7e2f7cbd4")
+	)
+	(gr_line
+		(start 173.44 77.8)
 		(end 173.44 129.2)
 		(stroke
 			(width 0.15)
 			(type solid)
 		)
-		(fill no)
 		(layer "F.SilkS")
-		(uuid "75c318d2-a58d-455e-8561-12525c3708ee")
+		(uuid "cdae4f83-a936-5c39-a169-a7e04320724b")
+	)
+	(gr_line
+		(start 173.44 129.2)
+		(end 170 129.2)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56f5c969-8559-5722-b0a2-848d1be05120")
+	)
+	(gr_line
+		(start 170 129.2)
+		(end 170 107.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "31db424d-37a3-5769-969a-19fa7a9005c2")
 	)
 	(gr_rect
 		(start 171.7 40.4)
