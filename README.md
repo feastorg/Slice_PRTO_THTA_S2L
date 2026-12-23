@@ -2,8 +2,8 @@
 
 A prototyping slice, made as a protoboard in the Slice form factor: a
 socketed Arduino Nano on the slice core, a grid of unconnected plated
-through-hole pads at 2.54 mm for circuits built by hand, and pin headers
-that bring out every Nano pin and supply rail beside it.
+through-hole pads at 2.54 mm for circuits built by hand, and header holes
+beside it that bring out D6–D13, A0–A7, RESET, AREF and the supply rails.
 
 **Board:** S, 70 × 100 mm · **MCU:** Arduino Nano, socketed ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
@@ -12,7 +12,10 @@ that bring out every Nano pin and supply rail beside it.
 
 ## Connections
 
-Every header is a 2.54 mm pin header, marked on the silkscreen.
+J1-J11 are 2.54 mm header holes, marked on the silkscreen. The board comes with no
+header in them: solder wires in, or fit pins or sockets to suit the circuit.
+Straight pins are Sullins PRPC0nnSAAN-RC, with nn the number of pins
+(PRPC008SAAN-RC for J4).
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
@@ -33,33 +36,37 @@ Every header is a 2.54 mm pin header, marked on the silkscreen.
 | Pin | Net | Purpose |
 | --- | --- | --- |
 | D2 | ESTOP | E-stop input, LOW = stop (1 kΩ in series, 100 kΩ to GND) |
-| D3 | INT | bus INT, through SW1 |
-| D4 | SYNC | bus SYNC, through SW1 |
+| D3 | INT | bus INT, through JP3 |
+| D4 | SYNC | bus SYNC, through JP4 |
 | D5 | LED | status LED (WS2812B, D1) |
 | D6–D13 | D6–D13 | J4 |
 | A0–A7 | A0–A7 | J5 |
-| A4, A5 | I2C_DAT, I2C_CLK | bus I2C, through SW1; also on J5 |
+| A4, A5 | I2C_DAT, I2C_CLK | bus I2C, through JP2 and JP1; also on J5 |
 
 ## Status
 
 - Built: not yet built. The silkscreen title reads "BREAD Slice /
   Prototyping / THT Array / SLC_PRTO_THTA / G3 r1 12-2026".
+- Hand parts: A1 (Arduino A000005), D1 and J12 (Sullins PPTC101LGBN-RC).
+- Not fitted: D2, C5 and C6, which feed +12V to the Nano's own regulator (build
+  option B on the schematic). The buck makes the +5V.
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering
+  the hand parts; a break-off tab sits partly in front of D1.
 - Tested: none recorded.
-- Known issues: [#11](https://github.com/feastorg/Slice_PRTO_THTA_S2L/issues/11)
-  (core v1 follow-ups: D2's value, the prototype-header exception).
+- Known issues: none open.
 
 ## Use
 
-SW1 connects the Nano to the bus. Each switch closes one link:
+JP1-JP4 are solder jumpers that connect the Nano to the bus, bridged as made:
 
-| Switch | Bus line | Nano pin |
+| Jumper | Bus line | Nano pin |
 | --- | --- | --- |
-| 1 | SYNC | D4 |
-| 2 | INT | D3 |
-| 3 | I2C SDA | A4 |
-| 4 | I2C SCL | A5 |
+| JP1 | I2C SCL | A5 |
+| JP2 | I2C SDA | A4 |
+| JP3 | INT | D3 |
+| JP4 | SYNC | D4 |
 
-Open a switch to free its Nano pin for other use.
+Cut a jumper to free its Nano pin for other use.
 
 Firmware: none yet. A sketch for this board reads the e-stop (D2) with no
 internal pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)

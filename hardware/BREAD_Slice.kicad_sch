@@ -3592,7 +3592,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "1e693e1b-ff32-4098-ad05-89794b4c8e97")
 		(property "Reference" "J6"
@@ -3765,7 +3765,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "359e92dc-86ec-4fc8-9b05-bdf60e12d025")
 		(property "Reference" "J7"
@@ -3867,7 +3867,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "35ef04c6-39a8-4194-bcdc-3dc8c266fe72")
 		(property "Reference" "J2"
 			(at 83.312 66.04 0)
@@ -4025,7 +4025,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "3b67714e-8e68-4137-aee2-f98da82947be")
 		(property "Reference" "J11"
@@ -4281,7 +4281,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4ae42f64-ace5-4764-add8-4521bb69f755")
 		(property "Reference" "J9"
@@ -4531,7 +4531,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "5c8b1063-e9c4-40ac-9fb6-6deca5921e8b")
 		(property "Reference" "J5"
@@ -4633,7 +4633,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6906e1e7-6226-487b-b19a-cdcd81563b27")
 		(property "Reference" "J8"
@@ -4889,7 +4889,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "98a41d79-4e15-482b-82ec-a99249265aa6")
 		(property "Reference" "J4"
@@ -4991,7 +4991,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b6b267ec-8ba5-4b7b-9e03-1d8abf8ccf41")
 		(property "Reference" "J1"
 			(at 83.312 59.69 0)
@@ -5380,7 +5380,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d9115137-dbbf-4562-b53e-6d567a065c13")
 		(property "Reference" "J10"
@@ -5482,7 +5482,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e3d0413c-c592-44f6-b611-ee6910b151ef")
 		(property "Reference" "J3"
 			(at 82.042 76.2 0)
