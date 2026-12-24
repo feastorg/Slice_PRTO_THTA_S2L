@@ -8,13 +8,16 @@ The connectors, the pin map and the limits are in the
 
 ## The slice core
 
-- **Supply:** +12V from the bus to +5V through U1, an AP63205 buck. It feeds the
-  Nano through its 5V pin, and the status LED D1.
+- **Supply:** +12V from the bus through D3 to U1, an AP63205 buck that makes +5V. It feeds the
+  Nano through its 5V pin, the e-stop buffer and the status LED D1. D3 (B340A) keeps USB power
+  from running back through the buck onto the bus. At 2 A out it takes about 0.5 V and 0.5 W, the
+  most by its datasheet. R4 and R5 start the buck at 7 to 8 V on the bus and keep it off on USB alone.
 - **Grounds:** the bus ground (GNDPWR) and the logic ground (GND) meet only at NT1,
   beside the buck.
-- **E-stop:** the bus line reaches D2 through R1 (1 kΩ). R2 (100 kΩ) pulls D2 low,
-  so an open line reads stop. Nothing on the board acts on it by itself: the
-  sketch must, and so must any circuit you add that can move, heat or switch.
+- **E-stop:** the bus line reaches the buffer U2 (74LVC1G17) through R1 (1 kΩ), and U2 drives D2
+  through R3 (1 kΩ). R2 (100 kΩ) pulls U2's input low, so an open line reads stop. A sketch
+  cannot drive the bus line. Nothing on the board acts on a stop by itself: the sketch must. A
+  circuit you add that can move, heat or switch needs its own hardware gate on `ESTOP_BUF`.
 - **Bus:** I2C (A4, A5), INT (D3) and SYNC (D4) go to the bus socket through the solder
   jumpers JP1-JP4.
 
@@ -22,6 +25,7 @@ The connectors, the pin map and the limits are in the
 
 - A grid of plated 1.0 mm holes at 2.54 mm. Two columns of 14 are GND.
 - J1-J11, header holes for the Nano's pins, +5V, 3V3, +12V, GND and the bus ground.
+- F1, a resettable fuse between the bus +12V and J6.
 - Build option B, not fitted: D2, C5 and C6 feed +12V to the Nano's own regulator,
-  which then makes the +5V (about 100 mA at most). Leave out U1, L1 and C1-C4 with
+  which then makes the +5V (about 100 mA at most). Leave out U1, L1, D3, C1-C4, R4 and R5 with
   it: never fit both.
