@@ -1,8 +1,8 @@
 # Prototyping Slice — THT Array (PRTO_THTA)
 
 A prototyping slice, made as a protoboard in the Slice form factor: a
-socketed Arduino Nano on the slice core, a grid of unconnected plated
-through-hole pads at 2.54 mm for circuits built by hand, and header holes
+socketed Arduino Nano on the slice core, a grid of plated through-hole
+pads at 2.54 mm, unconnected but for two GND columns, for circuits built by hand, and header holes
 beside it that bring out D6–D13, A0–A7, RESET, AREF and the supply rails.
 
 **Board:** S, 70 × 100 mm · **MCU:** Arduino Nano, socketed ·
