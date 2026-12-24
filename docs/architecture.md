@@ -1,51 +1,25 @@
 ---
 title: "Architecture Overview"
-description: "High-level architecture: electrical, firmware, and mechanical design notes."
+description: "How the THT array prototyping slice is built: the slice core and what it adds."
 ---
 
-Overview of the electrical, firmware, and mechanical design of this Slice.
+The connectors, the pin map and the limits are in the
+[README](https://github.com/feastorg/Slice_PRTO_THTA_S2L#readme).
 
-## 🧠 Purpose
+## The slice core
 
-<!-- Briefly describe the function of the Slice -->
+- **Supply:** +12V from the bus to +5V through U1, an AP63205 buck. It feeds the
+  Nano through its 5V pin, and the status LED D1.
+- **Grounds:** the bus ground (GNDPWR) and the logic ground (GND) meet only at NT1,
+  beside the buck.
+- **E-stop:** the bus line reaches D2 through R1 (1 kΩ). R2 (100 kΩ) pulls D2 low,
+  so an open line reads stop. Nothing on the board acts on it by itself: the
+  sketch must, and so must any circuit you add that can move, heat or switch.
+- **Bus:** I2C (A4, A5), INT (D3) and SYNC (D4) go to the bus socket through the solder
+  jumpers JP1-JP4.
 
-This Slice is designed as a template for creating new Slice modules, with variants supporting different mechanical and electrical configurations. It is intended to standardize layout and encourage reuse.
+## What this board adds
 
-## 🔌 Interfaces
-
-| Signal | Connector | Direction | Voltage | Notes |
-| ------ | --------- | --------- | ------- | ----- |
-| ...    | ...       | ...       | ...     | ...   |
-
-## 🪛 MCU Pin Mapping
-
-| MCU Pin | Function | Net | Notes |
-| ------- | -------- | --- | ----- |
-| ...     | ...      | ... | ...   |
-
-### DUMP
-
-- Supported MCU Dev Boards:
-  - Arduino Nano Original (ATMega328P)
-  - Arduino Nano Every (ATMega4809)
-  - STM32 Nucleo-32 series (e.g. L432KC, F303K8)
-  - Other Nano-format boards also supported:
-    - Any MCU board using the standard Arduino Nano pinout and 0.1" dual-row 15x2 header format
-    - Nano ESP32 and ESP32-S2 variants with Nano footprint (e.g. Nano ESP32 by Arduino, or 3rd party clones)
-    - RP2040 Nano-form boards (e.g. Nano RP2040 Connect, Seeed Studio RP2040 Nano)
-    - CH32V203 or CH32V003 Nano-format RISC-V dev boards
-
-## 🔋 Power Domains
-
-- Logic power: ...
-- High-current domain: ...
-
-## 🧩 Mechanical
-
-- Mounting pattern: ...
-- Dimensions: ...
-- Notes: ...
-
----
-
-<!-- Optional: Add block diagrams or images under docs/assets/ -->
+- A grid of plated 1.0 mm holes at 2.54 mm. Two columns of 14 are GND.
+- J1-J11, header holes for the Nano's pins, +5V, 3V3, +12V, GND and the bus ground.
+- Build option B, not fitted: D2, C5 and C6 feed +12V to the Nano's own regulator.
