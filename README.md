@@ -76,11 +76,16 @@ Nano as that module's controller only.
 **Fit the Loaf's printed guide, supply off, and check that pin 1 meets pin 1.** One pin off puts 12 V
 on the bus lines.
 
-**USB with the Loaf off powers this Slice only,** with everything you add to its +5V. The Nano's own fuse is
-500 mA. D3 keeps USB off the +12V bus, apart from the diode's leakage: 0.5 mA at most at 25 °C (B340A datasheet).
+**USB does not feed the Loaf.** On USB alone, everything on this Slice's +5V runs from the PC's
+port. The Nano's own fuse is 500 mA. D3 keeps USB off the +12V bus, apart from its leakage
+(B340A: 0.5 mA at most at 25 °C, 20 mA at 100 °C), and the buck stays off until the bus has 7 to 8 V.
 
 **Draw 1.2 A at most from J6.** F1 (PTTC SMD1812P200TF/16) holds 2 A at 23 °C and 1.45 A at 70 °C, and trips at
-3.5 A. After a short, take the load off and let it cool: it resets by itself.
+3.5 A.
+
+A short here takes the 12 V of the whole stack down until F1 trips, which takes seconds, and with a small
+supply it may never trip. The other Slices then start again by themselves. Press the stop and switch the
+Loaf off before you clear the short.
 
 JP1-JP4 are solder jumpers that connect the Nano to the bus, bridged as made:
 
