@@ -1,8 +1,8 @@
 # Prototyping Slice — THT Array (PRTO_THTA)
 
 A prototyping slice, made as a protoboard in the Slice form factor: a
-socketed Arduino Nano on the slice core, a grid of unconnected plated
-through-hole pads at 2.54 mm for circuits built by hand, and header holes
+socketed Arduino Nano on the slice core, a grid of plated through-hole
+pads at 2.54 mm, unconnected but for two GND columns, for circuits built by hand, and header holes
 beside it that bring out D6–D13, A0–A7, RESET, AREF and the supply rails.
 
 **Board:** S, 70 × 100 mm · **MCU:** Arduino Nano, socketed ·
@@ -31,6 +31,13 @@ Straight pins are Sullins PRPC0nnSAAN-RC, with nn the number of pins
 | J1 | AREF / GND | pin 1 Nano AREF, pin 2 GND |
 | J3 | 3V3 / GND | pin 1 the Nano's 3.3 V output, pin 2 GND |
 
+The Nano's 3V3 pin gives 50 mA at most, from its FT232RL (Arduino A000005
+datasheet, power tree). Use the +5V headers and your own regulator for more.
+
+**Two columns of the grid are logic ground:** the ones in the boxes marked GND, 14
+pads each. Every other grid pad stands alone. The GND pads join the ground plane
+without thermal relief, so they need a hot iron and a few seconds more.
+
 ## Nano pin map
 
 | Pin | Net | Purpose |
@@ -56,6 +63,12 @@ Straight pins are Sullins PRPC0nnSAAN-RC, with nn the number of pins
 - Known issues: none open.
 
 ## Use
+
+**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
+Nano's +5V. From there current runs back through the buck (L1, then U1's
+internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
+the Loaf shares that bus, so one laptop port may try to power them all. Power
+the Loaf first, or take the Slice out.
 
 JP1-JP4 are solder jumpers that connect the Nano to the bus, bridged as made:
 
