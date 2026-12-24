@@ -20,7 +20,7 @@ Straight pins are Sullins PRPC0nnSAAN-RC, with nn the number of pins
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J9 | PGND | bus power ground (GNDPWR), all 6 pins |
-| J6 | +12V | bus +12V, all 6 pins |
+| J6 | +12V, 12V 1.2A | bus +12V through the resettable fuse F1, all 6 pins, 1.2 A in all |
 | J4 | I/O, D6–D13 | pin 1 D6 through pin 8 D13; D11–D13 are MOSI, MISO, SCK |
 | J7 | +5V | +5V from the slice's buck, all 8 pins |
 | J10 | GND | logic ground, all 8 pins |
@@ -35,14 +35,15 @@ The Nano's 3V3 pin gives 50 mA at most, from its FT232RL (Arduino A000005
 datasheet, power tree). Use the +5V headers and your own regulator for more.
 
 **Two columns of the grid are logic ground:** the ones in the boxes marked GND, 14
-pads each. Every other grid pad stands alone. The GND pads join the ground plane
+pads each. Every other grid pad stands alone. **30 V DC at most, never mains:** the ground plane
+passes 0.25 mm from the bare pads. The GND pads join the ground plane
 without thermal relief, so they need a hot iron and a few seconds more.
 
 ## Nano pin map
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | ESTOP | E-stop input, LOW = stop (1 kΩ in series, 100 kΩ to GND) |
+| D2 | ESTOP | E-stop input, LOW = stop, through the buffer U2 |
 | D3 | INT | bus INT, through JP3 |
 | D4 | SYNC | bus SYNC, through JP4 |
 | D5 | LED | status LED (WS2812B, D1) |
@@ -50,11 +51,19 @@ without thermal relief, so they need a hot iron and a few seconds more.
 | A0–A7 | A0–A7 | J5 |
 | A4, A5 | I2C_DAT, I2C_CLK | bus I2C, through JP2 and JP1; also on J5 |
 
+**D2 is the stack's e-stop. Never make it an output and never switch its pull-up on. Do not run
+example sketches that use pins 2 to 5:** D3, D4 and D5 are INT, SYNC and the status LED.
+U2 keeps such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
+
+**A4 and A5 are the whole stack's I2C.** Remove a module's own pull-ups, or cut JP1 and JP2 and use the
+Nano as that module's controller only.
+
 ## Status
 
 - Built: not yet built. The silkscreen title reads "BREAD Slice /
   Prototyping / THT Array / SLC_PRTO_THTA / G3 r1 12-2026".
-- Hand parts: A1 (Arduino A000005), D1 and J12 (Sullins PPTC101LGBN-RC).
+- Hand parts: A1 (Arduino A000005) in two 1x15 2.54 mm female headers (Sullins PPTC151LFBN-RC or
+  equal), D1 and J12 (Sullins PPTC101LGBN-RC). JLC places the other 16 parts, all on the back.
 - Not fitted: D2, C5 and C6, which feed +12V to the Nano's own regulator (build
   option B on the schematic). The buck makes the +5V.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering
@@ -64,11 +73,19 @@ without thermal relief, so they need a hot iron and a few seconds more.
 
 ## Use
 
-**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
-Nano's +5V. From there current runs back through the buck (L1, then U1's
-internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
-the Loaf shares that bus, so one laptop port may try to power them all. Power
-the Loaf first, or take the Slice out.
+**Fit the Loaf's printed guide, supply off, and check that pin 1 meets pin 1.** One pin off puts 12 V
+on the bus lines.
+
+**USB does not feed the Loaf.** On USB alone, everything on this Slice's +5V runs from the PC's
+port. The Nano's own fuse is 500 mA. D3 keeps USB off the +12V bus, apart from its leakage
+(B340A: 0.5 mA at most at 25 °C, 20 mA at 100 °C), and the buck stays off until the bus has 7 to 8 V.
+
+**Draw 1.2 A at most from J6.** F1 (PTTC SMD1812P200TF/16) holds 2 A at 23 °C and 1.45 A at 70 °C, and trips at
+3.5 A.
+
+A short here takes the 12 V of the whole stack down until F1 trips, which takes seconds, and with a small
+supply it may never trip. The other Slices then start again by themselves. Press the stop and switch the
+Loaf off before you clear the short.
 
 JP1-JP4 are solder jumpers that connect the Nano to the bus, bridged as made:
 
