@@ -3908,14 +3908,13 @@
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
 		(tags "net tie solder jumper bridged")
 		(property "Reference" "JP2"
-			(at 0 -1.8 0)
+			(at 2.37 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "ff7aef5d-4311-4f27-ac9c-5bd6ee79638d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.6)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -4658,7 +4657,7 @@
 		(descr "Through hole angled socket strip, 1x10, 2.54mm pitch, 8.51mm socket length, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole angled socket strip THT 1x10 2.54mm single row")
 		(property "Reference" "J12"
-			(at -4.38 -2.77 0)
+			(at 0 -2.6 0)
 			(layer "F.SilkS")
 			(uuid "00872d21-0edf-4396-b19a-3496a187e80d")
 			(effects
@@ -6148,14 +6147,13 @@
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
 		(tags "net tie solder jumper bridged")
 		(property "Reference" "JP1"
-			(at 0 -1.8 0)
+			(at 2.37 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "74e55b6a-3098-4219-b0c8-10ffe06bfdc5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.6)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -6532,14 +6530,13 @@
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
 		(tags "net tie solder jumper bridged")
 		(property "Reference" "JP3"
-			(at 0 -1.8 0)
+			(at 2.37 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "99c800b8-5e5f-40d5-8ebd-fb7f39668167")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.6)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -7755,14 +7752,13 @@
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
 		(tags "net tie solder jumper bridged")
 		(property "Reference" "JP4"
-			(at 0 -1.8 0)
+			(at 2.37 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "c2c0eedc-ba9d-44a9-9554-61549b723652")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.6)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -10552,7 +10548,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "4.7uH Isat>=1.4A"
+		(property "Value" "4.7uH Isat>=3A"
 			(at 0 -2.28 180)
 			(layer "B.Fab")
 			(uuid "f999fb15-c6b0-4900-a6fd-facedab6c9d5")
@@ -10800,26 +10796,6 @@
 		(uuid "fc032e46-13c1-47f1-8a1c-0a4d8eedebe6")
 	)
 	(gr_line
-		(start 169.86 104.45)
-		(end 169.86 77.8)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "68b166ba-1fb6-5a75-b766-ec4ad96b2e22")
-	)
-	(gr_line
-		(start 169.86 77.8)
-		(end 166.57 77.8)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "c6802e6a-b28c-5bb1-8228-add7fc16e447")
-	)
-	(gr_line
 		(start 166.57 77.8)
 		(end 166.57 129.08)
 		(stroke
@@ -10840,6 +10816,26 @@
 		(uuid "eadfaacc-2005-5782-bd46-d830ee0003c3")
 	)
 	(gr_line
+		(start 169.86 77.8)
+		(end 166.57 77.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6802e6a-b28c-5bb1-8228-add7fc16e447")
+	)
+	(gr_line
+		(start 169.86 104.45)
+		(end 169.86 77.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "68b166ba-1fb6-5a75-b766-ec4ad96b2e22")
+	)
+	(gr_line
 		(start 169.86 129.08)
 		(end 169.86 107.35)
 		(stroke
@@ -10848,16 +10844,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "510c45cb-5183-56f1-8d9e-8ba903f9c949")
-	)
-	(gr_line
-		(start 170 104.45)
-		(end 170 77.8)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "db4d0215-360a-5301-9ee7-b8d78d7cec61")
 	)
 	(gr_line
 		(start 170 77.8)
@@ -10870,24 +10856,14 @@
 		(uuid "fadba921-e352-5697-8b3b-3bd7e2f7cbd4")
 	)
 	(gr_line
-		(start 173.44 77.8)
-		(end 173.44 129.2)
+		(start 170 104.45)
+		(end 170 77.8)
 		(stroke
 			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "cdae4f83-a936-5c39-a169-a7e04320724b")
-	)
-	(gr_line
-		(start 173.44 129.2)
-		(end 170 129.2)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "56f5c969-8559-5722-b0a2-848d1be05120")
+		(uuid "db4d0215-360a-5301-9ee7-b8d78d7cec61")
 	)
 	(gr_line
 		(start 170 129.2)
@@ -10939,6 +10915,26 @@
 		)
 		(layer "F.SilkS")
 		(uuid "3dc7f781-b541-4647-904a-f79e045b0023")
+	)
+	(gr_line
+		(start 173.44 77.8)
+		(end 173.44 129.2)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cdae4f83-a936-5c39-a169-a7e04320724b")
+	)
+	(gr_line
+		(start 173.44 129.2)
+		(end 170 129.2)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56f5c969-8559-5722-b0a2-848d1be05120")
 	)
 	(gr_line
 		(start 173.6 76.4)
@@ -11084,18 +11080,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "4260f0a8-ef1b-41f3-bf98-9e2ac46a984a")
-	)
-	(gr_text "${SOURCE_STAMP}"
-		(at 157.6 138.5 0)
-		(layer "B.SilkS")
-		(uuid "e07dc2a5-8303-5446-85ff-f4bf62c9b341")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
 	)
 	(gr_text "~{RESET}"
 		(at 167.9 107.3 90)
@@ -11627,6 +11611,18 @@
 				(size 2 2)
 				(thickness 0.15)
 			)
+		)
+	)
+	(gr_text "${SOURCE_STAMP}"
+		(at 157.6 138.5 0)
+		(layer "B.SilkS")
+		(uuid "e07dc2a5-8303-5446-85ff-f4bf62c9b341")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+			(justify mirror)
 		)
 	)
 	(gr_text "12V->5V Reg"
@@ -21813,7 +21809,7 @@
 	)
 	(segment
 		(start 137.5 86.275)
-		(end 137.5 88.475)
+		(end 137.5 88.65)
 		(width 1)
 		(layer "F.Cu")
 		(net "GND")
@@ -22416,7 +22412,7 @@
 		(uuid "9a0a5ecc-8307-4fbc-92ea-5903118b6e69")
 	)
 	(via
-		(at 137.5 88.475)
+		(at 137.5 88.65)
 		(size 0.8)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
@@ -22853,7 +22849,7 @@
 	)
 	(segment
 		(start 133.175 88.475)
-		(end 137.5 88.475)
+		(end 137.325 88.475)
 		(width 1)
 		(layer "B.Cu")
 		(net "GND")
@@ -22866,6 +22862,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "985ede6f-09e6-4aa1-873b-b18aefee65dd")
+	)
+	(segment
+		(start 137.325 88.475)
+		(end 137.5 88.65)
+		(width 1)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "9d77975c-26e1-5f57-87b8-88a9858005ab")
 	)
 	(segment
 		(start 131.15 119.455)
