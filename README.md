@@ -98,7 +98,10 @@ JP1-JP4 are solder jumpers that connect the Nano to the bus, bridged as made:
 
 Cut a jumper to free its Nano pin for other use.
 
-Firmware: none yet. A sketch for this board reads the e-stop (D2) with no
+Firmware: only a bench test sketch, a PlatformIO project in `firmware/`. Once a
+second it prints the e-stop input on serial and shows it on the status LED, for the
+steps of [`docs/testing.md`](docs/testing.md). It has not run on hardware.
+Your own sketch must read the e-stop (D2) with no
 internal pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
 requires of a G3 board.
 
